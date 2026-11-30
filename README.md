@@ -15,7 +15,7 @@ Participating in both the Individual and Team Games also taught me valuable less
 
 
 ## NCL Fall 2026 Highlights
--> Individual Game Report:  cyberskyline.com/report/8RH9VW1CQ981
+-> Individual Game Report:  https://cyberskyline.com/report/8RH9VW1CQ981
 
 - Ranked in the 79th percentile overall, achieving 95.9% accuracy across multiple cybersecurity domains.
     
@@ -24,6 +24,7 @@ Participating in both the Individual and Team Games also taught me valuable less
 - Applied analytical problem-solving, time management, and strategic task prioritization in a time-constrained competitive environment.
 
 
--> Team Game Report:  cyberskyline.com/report/3PLWVH44G069 
+-> Team Game Report:  https://cyberskyline.com/report/3PLWVH44G069
+
 
  
